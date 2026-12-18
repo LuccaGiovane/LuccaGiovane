@@ -4,7 +4,7 @@
 <!-- Presentation -->
 <p align="center">
   <a href="https://luccagiovane.github.io/Portfolio/">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&color=8839ef&size=30&center=true&vCenter=true&width=1000&lines=Hello%2C+World!;My+name+is+Lucca;Full-Stack+Developer+%40+TARS;MSc+student+in+Computer+Science+%40+UEL;Be+Welcome!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&color=8839ef&size=30&center=true&vCenter=true&width=1000&lines=Hello%2C+World!;My+name+is+Lucca;Full-Stack+Developer+%26+Tech+Lead+%40+TARS;Computer+Science+graduate+from+UEL;Welcome+to+my+GitHub!" alt="Typing SVG" />
   </a>
 </p>
 
